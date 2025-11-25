@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VIBE - Contact Us</title>
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    :root {
+      --color-primary: #574b90;
+      --color-accent: #f9ca24;
+      --color-bg: #f6f6f6;
+      --color-text: #333333;
+      --font-main: 'Montserrat', Arial, sans-serif;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-main);
+      background: var(--color-bg);
+      color: var(--color-text);
+      min-height: 100vh;
+    }
+    .navbar {
+      background: var(--color-primary);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 3rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    }
+    .brand-logo {
+      font-weight: 800;
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 2em;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .nav-links a.active, .nav-links a:hover {
+      color: var(--color-accent);
+    }
+    .contact-container {
+      max-width: 500px;
+      background: #fff;
+      margin: 3rem auto;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(87, 75, 144, 0.07);
+      padding: 2.5rem 2rem;
+    }
+    .contact-title {
+      font-size: 2.3rem;
+      font-weight: 900;
+      color: var(--color-primary);
+      margin-bottom: .7rem;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+    .contact-description {
+      color: #444;
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+    form label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.3em;
+      margin-top: 1.2em;
+    }
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: .7em;
+      border: 1.2px solid #dedede;
+      border-radius: 8px;
+      font-size: 1em;
+      margin-bottom: .5em;
+      font-family: var(--font-main);
+      background: #f9f9ff;
+    }
+    .gender-options,
+    .style-options {
+      margin-bottom: .5em;
+    }
+    .style-options label,
+    .gender-options label {
+      font-weight: 400;
+      margin-right: 1em;
+      cursor: pointer;
+    }
+    .suggestion {
+      width: 100%;
+      min-height: 40px;
+      resize: vertical;
+      padding: .7em;
+      border: 1.2px solid #dedede;
+      border-radius: 8px;
+      font-size: 1em;
+      background: #f9f9ff;
+      font-family: var(--font-main);
+    }
+    .submit-btn {
+      width: 100%;
+      padding: 1em;
+      margin-top: 1.7em;
+      border: none;
+      border-radius: 30px;
+      background: var(--color-primary);
+      font-size: 1.15rem;
+      font-weight: bold;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+      box-shadow: 0 4px 16px rgba(249, 202, 36, 0.08);
+    }
+    .submit-btn:hover {
+      background: var(--color-accent);
+      color: var(--color-primary);
+    }
+    @media (max-width: 600px) {
+      .contact-container {
+        margin: 1rem;
+        padding: 1rem;
+      }
+      .navbar {
+        flex-direction: column;
+        padding: 1rem 1rem;
+      }
+      .brand-logo {
+        margin-bottom: 0.5em;
+      }
+      .nav-links {
+        margin-bottom: 0.5em;
+      }
+      .contact-title {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand-logo">VIBE</div>
+    <div class="nav-links">
+      <a href="home.HTML">Home</a>
+      <a href="Shop.html">Shop</a>
+      <a href="About us.html">About us</a>
+      <a class="active" href="Contact us.html">Contact us</a>
+    </div>
+  </nav>
+  <div class="contact-container">
+    <div class="contact-title">💫 Contact Us 💫</div> <br>
+    <div class="contact-description">
+      Welcome to the world of youthful fashion!<br>
+      Share your opinion about the latest trends or suggest a new style.
+    </div>
+    <form>
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="Full Name" placeholder="Enter your full name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="Email" placeholder="Enter your email">
+
+      <label>Gender</label>
+      <span class="gender-options">
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+      </span>
+
+      <label>What is your favorite style?</label>
+      <span class="style-options">
+        <label><input type="checkbox" name="style" value="Casual"> Casual</label>
+        <label><input type="checkbox" name="style" value="Classic"> Classic</label>
+        <label><input type="checkbox" name="style" value="Sport"> Sport</label>
+      </span>
+
+      <label for="suggestion">Do you have any suggestions for a new style or design?</label>
+      <textarea class="suggestion" id="suggestion" name="feedback" placeholder="Your suggestion..."></textarea>
+
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
